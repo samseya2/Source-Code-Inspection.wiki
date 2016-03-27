@@ -102,7 +102,7 @@ Fluxo Principal
 2.1	Diagrama de Classes Principal
 
  
-
+![](https://github.com/samseya2/Source-Code-Inspection/raw/master_1/doc/img/DiagClasses.png)
 
 2.2	Diagrama de Classes de interação
 
