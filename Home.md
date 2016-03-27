@@ -11,7 +11,7 @@ Cliente | Usuário da máquina de vender bilhetes.
 
 1.2	Diagrama dos Casos de Uso
 
-![](Source-Code-Inspection/doc/img/casosDeUso.png)
+![](https://raw.githubusercontent.com/samseya2/Source-Code-Inspection/master/doc/img/casosDeUso.png)
 
 1.3	Especificação dos Casos de Uso
 
@@ -89,6 +89,8 @@ Fluxo Principal
 	3. O sistema informa o saldo atual. Caso de Uso é encerrado.
 
 1.4	Protótipos
+
+
 
 1.4.1	Tela principal
 
