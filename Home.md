@@ -29,7 +29,7 @@ Pós-condição |	O valor inserido é adicionado ao saldo total disponível.
 Pontos de Inclusão |	N/D
 Pontos de Extensão |	N/D
 
-----------------
+-
  Fluxo Principal
 
 1. O Cliente insere uma nota de papel-moeda.  | .
