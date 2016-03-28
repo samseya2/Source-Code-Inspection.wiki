@@ -31,7 +31,8 @@ Pontos de Extensão |	N/D
 
 ----------------
  Fluxo Principal
-1. O Cliente insere uma nota de papel-moeda.  
+------------|----------
+1. O Cliente insere uma nota de papel-moeda.  | .
 	2. O Sistema mostra uma mensagem informando para o Cliente aguardar alguns instantes.
 	3. O Sistema valida a nota de papel-moeda inserida.
 	4. O Sistema adiciona o valor ao saldo disponível.
