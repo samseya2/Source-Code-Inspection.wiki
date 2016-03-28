@@ -87,11 +87,12 @@ Pós-condição|	O valor em nota de papel-moeda é devolvido e o saldo disponív
 Pontos de Inclusão|	N/D
 Pontos de Extensão|	N/D
 
-Fluxo Principal
-1. O Cliente solicita devolução do saldo restante como troco.	
-	2. O Sistema verifica o saldo e devolve a quantidade do saldo em notas de papel-moeda.
-	3. O Sistema zera o valor do saldo.
-	3. O sistema informa o saldo atual. Caso de Uso é encerrado.
+ | Fluxo Principal |
+--------|----------
+1. O Cliente solicita devolução do saldo restante como troco. |	
+	| 2. O Sistema verifica o saldo e devolve a quantidade do saldo em notas de papel-moeda.
+	| 3. O Sistema zera o valor do saldo.
+	| 3. O sistema informa o saldo atual. Caso de Uso é encerrado.
 
 1.4	Protótipos
 
