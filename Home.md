@@ -75,8 +75,8 @@ Pontos de Extensão|	N/D
 
 1.3.2	CSU03 – Solicitar troco
 
-Identificador|	CSU03
-------------------------
+Identificador |	CSU03
+-----------|-------------
 Nome|	Solicitar troco
 Atores	|Cliente
 Sumário|	O troco é devolvido. Vale ressaltar que o troco também é em nota de papel-moeda.
