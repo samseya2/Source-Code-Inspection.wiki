@@ -69,8 +69,8 @@ Pontos de Extensão|	N/D
 
  | Fluxo de Exceção 1: 2a. O saldo é insuficiente para emissão do bilhete. |
 -----------|----------------
-	| 1. O Sistema informa que o saldo é insuficiente.
-	| 2. Volta ao passo 3 do Fluxo Principal.
+            | 1. O Sistema informa que o saldo é insuficiente.
+            | 2. Volta ao passo 3 do Fluxo Principal.
 
 
 1.3.2	CSU03 – Solicitar troco
