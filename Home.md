@@ -100,7 +100,7 @@ Pontos de Extensão|	N/D
 
 1.4.1	Tela principal
 
- 
+ ![](https://github.com/samseya2/Source-Code-Inspection/raw/master_1/doc/img/TelaPrincipal.png)
 
 
 2	Projeto Orientado a Objetos
