@@ -11,7 +11,7 @@ Cliente | Usuário da máquina de vender bilhetes.
 
 1.2	Diagrama dos Casos de Uso
 
-![](https://raw.githubusercontent.com/samseya2/Source-Code-Inspection/master/doc/img/casosDeUso.png)
+![](https://github.com/samseya2/Source-Code-Inspection/raw/master_1/doc/img/CasoDeUso1.png)
 
 1.3	Especificação dos Casos de Uso
 
@@ -106,17 +106,18 @@ Fluxo Principal
 
 2.2	Diagrama de Classes de interação
 
+![](https://github.com/samseya2/Source-Code-Inspection/raw/master_1/doc/img/DiagClassesInteracao.png)
  
 2.3	Diagrama de Seqüência – Inserir dinheiro
 
- 
+ ![](https://github.com/samseya2/Source-Code-Inspection/raw/master_1/doc/img/DiagSequencia1.png)
 
 2.4	Diagrama de Seqüência – Solicitar bilhete
 
- 
+ ![](https://github.com/samseya2/Source-Code-Inspection/raw/master_1/doc/img/DiagSequencia2.png)
 
 2.5	Diagrama de Seqüência – Solicitar troco
 
- 
+ ![](https://github.com/samseya2/Source-Code-Inspection/raw/master_1/doc/img/DiagSequencia3.png)
 
 É importante salientar que estes diagramas representam apenas o fluxo principal dos casos de uso.
